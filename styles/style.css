@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Fira+Code:wght@300..700&display=swap");
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  width: 100%;
+  height: 80px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #4c9f38;
+}
+
+.nav_bar {
+  display: flex;
+}
+
+.link_list {
+  display: flex;
+  gap: 2rem;
+
+  list-style: none;
+}
+/* Link */
+.link_list > li > a {
+  font-family: "Elms Sans", "Arial", "Times New Roman";
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  width: 100%;
+  min-height: 100vh;
+}
+
+#introduction,
+#objective,
+#solution {
+  width: 100%;
+  min-height: 100vh;
+}
+
+#introduction {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+#ods-image {
+  width: 30%;
+}
+
+.intro_info_box {
+  width: 50%;
+  height: auto;
+  background: lightgreen;
+  padding: 1rem;
+}
+
+#objective {
+  background-color: lightgreen;
+}
+
+#solution {
+  background-color: lightcoral;
+}
